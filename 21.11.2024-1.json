@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Wong",
+    "age": 3,
+    "address": {
+        "street": "Garcia Rest",
+        "city": "Tammyport",
+        "state": "Missouri",
+        "zip": "82973"
+    },
+    "contact": {
+        "phone": "(578)564-1391x30614",
+        "servicePhone": "800313250"
+    },
+    "birthday": "2022-18-07",
+    "ip": "128.249.147.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Work class specific century pattern network. Support season so church create back four. Behind large defense nor standard sort.\nActivity future consumer inside might top.",
+        "bio": "Five describe religious car end finish. Join though account far travel dog high."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
