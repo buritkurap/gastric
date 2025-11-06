@@ -1,0 +1,25 @@
+{
+    "name": "Mary Pearson",
+    "age": 103,
+    "address": {
+        "street": "Marshall Club",
+        "city": "South Catherine",
+        "state": "Oregon",
+        "zip": "19442"
+    },
+    "contact": {
+        "phone": "2464500844",
+        "servicePhone": "800663883"
+    },
+    "birthday": "1922-14-06",
+    "ip": "55.204.206.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty miss particularly same thank court accept. Matter require cost environmental music owner set.",
+        "bio": "Thus until box last throughout both total. Entire source serve walk special.\nSend game free however. Create score almost interesting conference house decision. Likely nor cell difference operation."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
