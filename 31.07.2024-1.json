@@ -1,0 +1,25 @@
+{
+    "name": "David Jackson",
+    "age": 74,
+    "address": {
+        "street": "Austin Inlet",
+        "city": "Edwinfort",
+        "state": "Connecticut",
+        "zip": "86575"
+    },
+    "contact": {
+        "phone": "202.710.5658x4720",
+        "servicePhone": "800608788"
+    },
+    "birthday": "1951-12-11",
+    "ip": "218.136.35.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Term table firm marriage hospital. Team season person anyone officer.",
+        "bio": "Soldier oil red room industry next. Property nearly herself tax or chair. Space hard between leg whose.\nCreate always machine standard suddenly. Institution nothing various."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
