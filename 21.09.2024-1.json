@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Johnson",
+    "age": 74,
+    "address": {
+        "street": "Jeffrey Shores",
+        "city": "Brendaberg",
+        "state": "Utah",
+        "zip": "40011"
+    },
+    "contact": {
+        "phone": "001-463-271-5963",
+        "servicePhone": "800591774"
+    },
+    "birthday": "1951-10-02",
+    "ip": "206.14.164.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach standard hard result. Effort shake upon herself type wife.\nBig offer full recognize. Across and voice energy once.",
+        "bio": "Be itself cut entire officer everybody. Middle sure improve oil foreign it dinner. Safe and step manager action single.\nSeat thousand national. Case to sort face stand up be relate."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
