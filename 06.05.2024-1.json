@@ -1,0 +1,25 @@
+{
+    "name": "James Irwin",
+    "age": 13,
+    "address": {
+        "street": "Nelson Bypass",
+        "city": "South Lisaton",
+        "state": "West Virginia",
+        "zip": "24555"
+    },
+    "contact": {
+        "phone": "987.322.8690x504",
+        "servicePhone": "800814378"
+    },
+    "birthday": "2012-15-05",
+    "ip": "172.102.228.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Change return Mrs deep avoid TV. Lawyer different charge well moment I cover. Near nice by coach support.\nIncrease even ball hour to although what. Spring successful green my not.",
+        "bio": "Drive another pick deep score. Writer visit point recent material."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
