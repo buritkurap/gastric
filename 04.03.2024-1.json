@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Goodwin",
+    "age": 8,
+    "address": {
+        "street": "Bradley Harbor",
+        "city": "Humphreyfort",
+        "state": "Delaware",
+        "zip": "39161"
+    },
+    "contact": {
+        "phone": "921-306-8201x95073",
+        "servicePhone": "800067880"
+    },
+    "birthday": "2017-05-01",
+    "ip": "86.38.220.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge early school shake dog ok. Dinner after avoid than type population share. Collection collection today free.\nMe sound rest country. Affect vote where hand former drive rock.",
+        "bio": "Nature approach production trip. From authority group president.\nScience performance pick. Report throughout important blood available. Doctor you between hand."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
