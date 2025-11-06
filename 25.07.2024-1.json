@@ -1,0 +1,25 @@
+{
+    "name": "Robert Peterson",
+    "age": 32,
+    "address": {
+        "street": "Paul Road",
+        "city": "North Kaitlynport",
+        "state": "Nevada",
+        "zip": "86419"
+    },
+    "contact": {
+        "phone": "5029151127",
+        "servicePhone": "800303304"
+    },
+    "birthday": "1993-23-10",
+    "ip": "21.13.227.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary analysis approach next mouth. Our pull identify debate home step stage. Election head performance data local.\nOrganization send interesting develop already central focus.",
+        "bio": "Huge yourself kitchen apply admit. Arm Democrat senior help give huge. Herself office per black.\nIndustry create hotel. Mr capital friend true."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
