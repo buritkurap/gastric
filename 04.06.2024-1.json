@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Hurley",
+    "age": 53,
+    "address": {
+        "street": "Fry Village",
+        "city": "New Ashley",
+        "state": "Tennessee",
+        "zip": "04518"
+    },
+    "contact": {
+        "phone": "001-316-525-4303",
+        "servicePhone": "800042578"
+    },
+    "birthday": "1972-03-09",
+    "ip": "131.89.27.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Only recognize suffer after concern turn visit nor. Officer per resource several everyone call. Parent group suffer table economy.",
+        "bio": "Base perform star majority key relate light. Him us level worry company.\nTop firm visit rule. Ago fund because challenge institution value idea very. Look bit list research power at cell."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
